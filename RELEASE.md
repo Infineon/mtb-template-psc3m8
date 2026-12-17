@@ -2,7 +2,10 @@
 
 ### What Changed?
 
-#### 1.0.5
+#### 2.1.0
+ - Removed three LQFP48 parts from the PSC3M8 device family
+
+#### 2.0.5
  - Update psc3m8.mk and psc3m8x****.design.modus templates to contain only the bare
    minimum baseline configuration for the target die (system clocks, power, and
    debug port). Removed peripheral enablement and all pin aliases.
@@ -21,12 +24,12 @@ This version of mtb-template-pse8xxgp was validated for compatibility with the f
 
 | Software and Tools                        | Version |
 | :---                                      | :----:  |
-| ModusToolbox™ Software Environment        | 3.8.0   |
+| ModusToolbox™ Software Environment        | 3.9.0   |
 | GCC Compiler                              | 11.3    |
 | IAR Compiler                              | 9.50    |
 | ARM Compiler                              | 6.22    |
 
-Minimum required ModusToolbox™ Software Environment: v3.8.0
+Minimum required ModusToolbox™ Software Environment: v3.9.0
 
 ### More information
 * [Development Board Documentation](https://www.cypress.com/documentation/development-kitsboards)

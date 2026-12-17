@@ -2,7 +2,7 @@
     "core": {
         "id": "62648b6c-6fa6-540b-a233-6b3e6a1ea5b9",
         "name": "mtb-template-psc3m8",
-        "version": "2.0.5.3243"
+        "version": "2.1.0.4187"
     },
     "opt": {
         "props": {
@@ -81,21 +81,6 @@
                 "psc3m8_components": []
             },
             "define_sets": {
-                "hal_defines": [
-                    {
-                        "description": "Option to indicate that the Hardware Abstraction Layer APIs are expected to be used. This will cause the BSP to add calls to initialize the system functions.",
-                        "display": "Using HAL interface",
-                        "options": [
-                            {
-                                "default": true,
-                                "define": "COMPONENT_MTB_HAL",
-                                "display": "COMPONENT_MTB_HAL",
-                                "value": ""
-                            }
-                        ],
-                        "type": "choice"
-                    }
-                ],
                 "psc3m8_defines": [
                     {
                         "description": "PLACEHOLDER:FLASH_BOOT",
@@ -105,6 +90,21 @@
                                 "default": true,
                                 "define": "FLASH_BOOT",
                                 "display": "FLASH_BOOT",
+                                "value": ""
+                            }
+                        ],
+                        "type": "choice"
+                    }
+                ],
+                "hal_defines": [
+                    {
+                        "description": "Option to indicate that the Hardware Abstraction Layer APIs are expected to be used. This will cause the BSP to add calls to initialize the system functions.",
+                        "display": "Using HAL interface",
+                        "options": [
+                            {
+                                "default": true,
+                                "define": "COMPONENT_MTB_HAL",
+                                "display": "COMPONENT_MTB_HAL",
                                 "value": ""
                             }
                         ],
